@@ -5,7 +5,7 @@ export const MAX_WEIGHT_KG = 150;
 export const MAX_DECLARED_VALUE_CENTS = 1_000_000;
 
 const INSURANCE_RATE_BP = 100; // 1% of declared value
-const INSURANCE_MINIMUM_CENTS = 150;
+const INSURANCE_MINIMUM_CENTS = process.env.INSURANCE_MINIMUM_CENTS ?? 150;
 const FUEL_SURCHARGE_BP = 850; // 8.5% of shipping
 const BASIS_POINTS = 10_000;
 
