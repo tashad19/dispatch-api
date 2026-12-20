@@ -162,4 +162,4 @@ stateDiagram-v2
 
 ---
 
-Dispatch is a sample project maintained for demonstrating automated CI-failure investigation.
+Dispatch is a sample project maintained for demonstrating automated CI-failure investigation. It's not an actual app.
