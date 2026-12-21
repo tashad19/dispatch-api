@@ -60,6 +60,6 @@ export function estimateDelivery(shipDate: Date, serviceLevel: ServiceLevel, zon
     throw new RangeError(`Unknown zone: ${String(zone)}`);
   }
   const day = startOfUtcDay(shipDate);
-  const pickup = isBusinessDay(day) ? day : addBusinessDays(day, 1);
+  const pickup = isBusinessDay(day) ? day : addBusinessDays(day, 0);
   return addBusinessDays(pickup, transitBusinessDays(serviceLevel, zone));
 }
