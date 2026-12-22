@@ -6,7 +6,7 @@ const SERIAL_DIGITS = 10;
 const TRACKING_PATTERN = /^HL\d{11}$/;
 
 /** Luhn check digit for a string of digits. */
-export function checkDigit(payload: string): number {
+export function checkDigit(payload: any): number {
   let sum = 0;
   // The rightmost payload digit is doubled, then every second digit going left.
   for (let i = payload.length - 1, double = true; i >= 0; i -= 1, double = !double) {
